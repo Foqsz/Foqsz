@@ -5,7 +5,7 @@
 </a>
 
 # 💫 About Me:
-Estudante de Análise e Desenvolvimento de Sistemas e Desenvolvedor BackEnd.
+Graduado em Análise e Desenvolvimento de Sistemas | Desenvolvedor de Software | Entusiasta do ecossistema .NET.
 
 ## 🌐 Social:
 <a href="https://www.linkedin.com/in/victorvinicius/">
