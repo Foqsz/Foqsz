@@ -33,6 +33,7 @@ Busco aprimorar continuamente meus conhecimentos técnicos e contribuir para o d
 
 <p>
   <img src="https://skillicons.dev/icons?i=cs,dotnet,js,html,css" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blazor/blazor-original.svg" width="48" alt="Blazor"/>
 </p>
 
 - C# e .NET
@@ -80,11 +81,32 @@ Busco aprimorar continuamente meus conhecimentos técnicos e contribuir para o d
 
 ### MyMusicLibrary
 
-API REST para gerenciamento de bibliotecas musicais, desenvolvida com ASP.NET Core, Entity Framework Core e MySQL.
+API REST para gerenciamento de bibliotecas musicais, com funcionalidades
+de gerenciamento de usuários, músicas, artistas e playlists.
 
-**Tecnologias:** C#, .NET, Entity Framework Core, MySQL e xUnit.
+O projeto aplica conceitos de arquitetura de software, regras de negócio,
+persistência de dados e testes automatizados.
+
+**Tecnologias:** C#, .NET, ASP.NET Core, Entity Framework Core,
+MySQL, xUnit e Moq.
 
 [Repositório](https://github.com/Foqsz/MyMusicLibrary)
+
+### VVSecurity
+
+Aplicação web voltada à geração de chaves de segurança
+criptograficamente seguras, desenvolvida com .NET 10,
+ASP.NET Core e Blazor.
+
+O projeto utiliza arquitetura em camadas, separação de
+responsabilidades, geração de chaves de alta entropia
+e conteinerização com Docker.
+
+**Tecnologias:** C#, .NET 10, ASP.NET Core, Blazor,
+Docker e System.Security.Cryptography.
+
+[Repositório](https://github.com/Foqsz/VVSecurity) |
+[Acessar aplicação](https://vvsecurity-frontend.onrender.com/)
 
 ---
 
