@@ -1,36 +1,95 @@
-<div style="text-align: center;">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=F7F7F7&center=true&width=435&lines=Bem-Vindo+ao+meu+GitHub!;Eu+sou+Victor+Vinicius+%3A)" alt="Typing SVG" />
-</a>
+<h1 align="center">Victor Vinicius</h1>
 
-# 💫 About Me:
-Graduado em Análise e Desenvolvimento de Sistemas | Desenvolvedor de Software | Entusiasta do ecossistema .NET.
+<p align="center">
+  Desenvolvedor de Software | C# / .NET · Paraíba, Brasil
+  <br>
+  Tecnólogo em Análise e Desenvolvimento de Sistemas (UNOPAR)
+</p>
 
-## 🌐 Social:
-<a href="https://www.linkedin.com/in/victorvinicius/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="30" />
-</a>
+<p align="center">
+  <a href="https://foqsz.github.io/">
+    <img src="https://img.shields.io/badge/PORTFÓLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/victorvinicius/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:contatovictorvinicius05@gmail.com">
+    <img src="https://img.shields.io/badge/E--MAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
+  </a>
+</p>
 
-# 💻 Tech Stack:
-<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-plain-wordmark.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sonarqube/sonarqube-plain-wordmark.svg" width="40" />
-</div>
+## Sobre mim
 
-# 📊 GitHub Stats:
-<img src="https://github-readme-stats.vercel.app/api?username=Foqsz&theme=dark&hide_border=true&include_all_commits=true&count_private=true" /><br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Foqsz&theme=dark&hide_border=true" /><br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Foqsz&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+Desenvolvedor de software com foco no ecossistema .NET, dedicado à construção de aplicações, APIs REST e soluções de software organizadas, testáveis e de fácil manutenção.
+
+Tenho experiência prática em projetos próprios envolvendo integração com bancos de dados, implementação de regras de negócio, testes automatizados e boas práticas de desenvolvimento.
+
+Busco aprimorar continuamente meus conhecimentos técnicos e contribuir para o desenvolvimento de soluções eficientes e de qualidade.
+
+## Stack tecnológica
+
+### Linguagens e frameworks
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,js,html,css" />
+</p>
+
+- C# e .NET
+- ASP.NET Core
+- Entity Framework Core
+- LINQ
+- JavaScript, HTML e CSS
+
+### Bancos de dados
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" alt="SQL Server"/>
+</p>
+
+- SQL Server
+- MySQL
+- MongoDB
+
+### Ferramentas e DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,visualstudio,vscode" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" width="48" alt="Azure DevOps"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sonarqube/sonarqube-original.svg" width="48" alt="SonarQube"/>
+</p>
+
+- Docker
+- Git e GitHub
+- Azure DevOps
+- SonarQube
+
+## Práticas de desenvolvimento
+
+- Programação Orientada a Objetos (POO)
+- Princípios SOLID
+- Clean Code
+- Arquitetura de software
+- Desenvolvimento de APIs REST
+- Testes automatizados com xUnit e Moq
+- Documentação de APIs com Swagger e OpenAPI
+- Integração e entrega contínuas (CI/CD)
+
+## Projetos em destaque
+
+### MyMusicLibrary
+
+API REST para gerenciamento de bibliotecas musicais, desenvolvida com ASP.NET Core, Entity Framework Core e MySQL.
+
+**Tecnologias:** C#, .NET, Entity Framework Core, MySQL e xUnit.
+
+[Repositório](https://github.com/Foqsz/MyMusicLibrary)
 
 ---
-</div>
+
+<p align="center">
+  <a href="https://foqsz.github.io/">Conheça meu portfólio</a>
+  •
+  <a href="https://www.linkedin.com/in/victorvinicius/">Conecte-se comigo no LinkedIn</a>
+</p>
