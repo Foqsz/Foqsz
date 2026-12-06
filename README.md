@@ -37,10 +37,10 @@ Busco aprimorar continuamente meus conhecimentos técnicos e contribuir para o d
 </p>
 
 - C# e .NET
-- ASP.NET Core
-- Entity Framework Core
-- LINQ
-- JavaScript, HTML e CSS
+- ASP.NET Core.
+- Entity Framework Core.
+- LINQ.
+- JavaScript, HTML e CSS.
 
 ### Bancos de dados
 
